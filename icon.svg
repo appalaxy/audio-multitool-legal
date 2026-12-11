@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Play Store icon, "Trim handles". The same drawing as the launcher icon
+     (android/app/src/main/res/drawable/ic_launcher_*.xml): the 72 dp visible area
+     of the 108 dp adaptive canvas, filling the square. Play rounds the corners. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="18 18 72 72">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="108" y2="108">
+      <stop offset="0" stop-color="#6C5FB8"/>
+      <stop offset="1" stop-color="#4A3F8A"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="108" height="108" fill="url(#bg)"/>
+  <rect x="43.5" y="30" width="21" height="48" fill="#FFFFFF" fill-opacity="0.14"/>
+  <path d="M33,49V59M40,45V63M68,46V62M75,50V58" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M47,40V68M54,34V74M61,42V66" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M43.5,30V78M64.5,30V78" stroke="#FFD166" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <circle cx="43.5" cy="30" r="3.2" fill="#FFD166"/>
+  <circle cx="64.5" cy="30" r="3.2" fill="#FFD166"/>
+</svg>
